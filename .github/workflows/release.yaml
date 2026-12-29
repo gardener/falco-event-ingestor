@@ -30,3 +30,5 @@ jobs:
     with:
       release-commit-target: branch
       next-version: ${{ inputs.next-version }}
+      create-release-branch: true
+      cleanup-release-branches: true
